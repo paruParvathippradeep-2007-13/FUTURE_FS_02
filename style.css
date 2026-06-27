@@ -1,0 +1,160 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* General Layout and Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0f172a;
+    margin: 0;
+    padding: 20px;
+    color: #f8fafc;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Main Heading Styles */
+h1 {
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+    color: #3b82f6;
+    margin-bottom: 30px;
+    text-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+h2 {
+    color: #60a5fa;
+    border-bottom: 2px solid #334155;
+    padding-bottom: 8px;
+    margin-top: 0;
+}
+
+/* Form Container Styles */
+.form-container {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 16px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+    margin-bottom: 30px;
+    border: 1px solid #334155;
+}
+
+#leadForm {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Input and Select Styles */
+#leadForm input, #leadForm select {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px;
+    background-color: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+/* Input Focus Glow Effect */
+#leadForm input:focus, #leadForm select:focus {
+    outline: none;
+    border-color: #3b82f6;
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+}
+
+/* Save Button Styles */
+#leadForm button {
+    background-color: #2563eb; 
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+/* Save Button Hover Animation */
+#leadForm button:hover {
+    background-color: #1d4ed8; 
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.4);
+}
+
+/* Table Container Styles */
+.table-container {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 16px; 
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); 
+    overflow-x: auto;
+    border: 1px solid #334155;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #334155;
+}
+
+/* Table Header Styles */
+th {
+    background-color: #0f172a; 
+    color: #3b82f6;
+    font-weight: 600;
+}
+
+/* Table Row Hover Effect */
+tr:hover {
+    background-color: #24344d;
+}
+
+/* Status Dropdown and Note Input Styles */
+.status-select {
+    padding: 6px;
+    background-color: #0f172a;
+    color: white;
+    border-radius: 6px;
+    border: 1px solid #475569;
+}
+
+.note-input {
+    width: 90%;
+    padding: 8px;
+    background-color: #0f172a;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 6px;
+}
+
+/* Delete Button Styles */
+.delete-btn {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Delete Button Hover Effect */
+.delete-btn:hover {
+    background-color: #b91c1c;
+    transform: scale(1.05);
+}
